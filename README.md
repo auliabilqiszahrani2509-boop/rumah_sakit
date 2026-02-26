@@ -1,4 +1,4 @@
-
+www.linkedin.com/in/aulia-bilqis-zahrani-9709383a5
 # 🏥 Database Rumah Sakit
 
 ## 👥 Anggota Kelompok
@@ -276,4 +276,5 @@ Database `rumah_sakit` terdiri dari:
 * Relasi foreign key
 * JOIN
 * Aggregate function
+
 
